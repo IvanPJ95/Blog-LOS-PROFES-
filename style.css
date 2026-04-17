@@ -1,0 +1,45 @@
+/* Estilo para que el contenido se divida en dos columnas (Tarea 5) */
+.home-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 100px 50px; /* 100px arriba para que el nav no lo tape */
+    gap: 30px;
+}
+
+.text-section { flex: 1; }
+.image-section { flex: 1; }
+
+.image-section img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 8px;
+}
+
+/* Estilo para el Nav siempre visible (Tarea 3) */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #333;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Estilo para el Footer (Tarea 4) */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
